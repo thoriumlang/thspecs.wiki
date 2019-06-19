@@ -1,1 +1,1 @@
- * [syntax](Syntax)
+ * [Syntax](Syntax)
