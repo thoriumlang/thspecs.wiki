@@ -1,1 +1,1 @@
-Welcome to the specs wiki!
+ * [syntax](Syntax)
