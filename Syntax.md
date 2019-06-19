@@ -1,1 +1,1 @@
-* [Types](types)
+* [Types](Types)
