@@ -6,4 +6,6 @@
 * [Namepsace](Namespace)
 * Enums
 * Symbols
+* Exceptions
+* Data structures
 * [Keywords](Keywords)
