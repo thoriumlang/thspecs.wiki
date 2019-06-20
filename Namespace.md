@@ -35,7 +35,7 @@ use org.thiriumlang.example.{
 };
 ```
 
-Finally, one can import everything from a package with the `*`:
+Finally, one can import everything from a package with the `*` symbol:
 ```
-use org.thiriumlang.example.*
+use org.thiriumlang.example.*;
 ```
