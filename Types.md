@@ -10,8 +10,10 @@ type Float {
 ```
 We create two types, `Float` and `Integer`. `Float` declares a method `add` that takes a `Float` as its only parameter and returns a `Float`.
 
+# Subtypes
 One can create a new type based on existing types. There are two ways of combining types to create new ones: intersection and union.
 
+## Union
 Using union (`&`), the subtype gets everything from the supertypes. Union looks like interfaces multiple inheritance in Java:
 ```
 type Number : Integer & Float {
@@ -20,6 +22,7 @@ type Number : Integer & Float {
 ```
 `Number` gets `add(Float)`, `add(Integer)` and `eq(Number)`. Think of it as "a number is both an integer and a float", hence the and-looking symbol `&`.
 
+## Intersection
 With intersection (`|`), the subtype only gets the common parts of the supertypes:
 ```
 type Number : Integer | Float {
