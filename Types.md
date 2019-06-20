@@ -14,6 +14,11 @@ type Float {
 ```
 We create two types, `Float` and `Integer`. `Float` declares a method `add` that takes a `Float` as its only parameter and returns a `Float`.
 
+# Visibility
+Types can have different visibility:
+* `private`: (default) the type is only visible within its enclosing [namespace](Namespaces);
+* `public`: the type is visible from anywhere.
+
 # Subtypes
 One can create a new type based on existing types. There are two ways of combining types to create new ones: intersection and union.
 
