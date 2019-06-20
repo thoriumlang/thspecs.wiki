@@ -1,4 +1,7 @@
-# Types
+# Introduction
+A type is the public signature every [class](Classes) exposes. There is no class without type, there is no [variable](Variables) without type.
+ 
+# Definition
 To create a new type, use the `type` keyword:
 ```
 type Integer {
