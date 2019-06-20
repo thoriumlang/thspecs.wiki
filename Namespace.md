@@ -1,4 +1,4 @@
-Every [Class](Class) and [Type](Type) belongs to a namespace. 
+Every [Classes](Classes) and [Types](Types) belong to a namespace. 
 
 The namespace of a class or type is fully defined by the physical location on disk, i.e. the path of the file defining it, from the root namespace folder. This means that unlike Java, we don't have a `package`-like keyword to set the namespace of a type or class.
 
