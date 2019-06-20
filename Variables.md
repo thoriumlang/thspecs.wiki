@@ -28,4 +28,6 @@ age = 34;
 var average : Float = 42;
 average = 56.43;
 ```
-Here, `age` is of type `Integer` and writing `age = 33.5` would be invalid. On the other side, even though `average` would be inferred to `Integer`, the `Float` type forces it to be of type `Float`. Writing `var average = 42.0` would have the same effect.
+Here, `age` is of type `Integer` and writing `age = 33.5` would be invalid.
+
+On the other side, even though `average` would be inferred to `Integer`, the `Float` type forces it to be of type `Float`. Writing `var average = 42.0` would have the same effect.
