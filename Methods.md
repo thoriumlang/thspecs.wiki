@@ -1,3 +1,9 @@
+# Introduction
+Nothing much to say. Methods work in a similar way as in Java, for instance. They have a signature, which consist of the type of parameters they take and the type of the return value they provide.
+
+Unlike Java, there is no "void" methods: every method must return something, even if that something is implicit and is a "void value".
+
+# Implementation
 Here is how to implement a method:
 ```
 identity(Integer i) {
@@ -17,6 +23,7 @@ identity = (Integer i) -> i;
 identity : Integer = (Integer i) -> i;
 ```
 
+# Visibility
 Method are always implemented within a [Class](Class). They have different visibility:
 * `private`: (default) the method is only visible within its enclosing [Class](Class);
 * `public`: the method is visible from anywhere;
