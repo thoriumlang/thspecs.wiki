@@ -18,3 +18,5 @@ class BlogPost : Post {
 }
 ```
 See [Methods](Methods) for more information about how to implement them.
+
+A class cannot inherit code from another class, only it's type (i.e. public methods).
