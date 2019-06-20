@@ -23,6 +23,11 @@ class BlogPost : Post {
 ```
 See [Methods](Methods) for more information about how to implement them.
 
+# Visibility
+Classes can have different visibility:
+* `private`: (default) the class is only visible within its enclosing [namespace](Namespaces);
+* `public`: the class is visible from anywhere.
+
 # Automatic types
 When declaring a class, an automatic type with the same name is created. This automatic type contains all the non-private method of the class it derives from, with the same visibility.
 
