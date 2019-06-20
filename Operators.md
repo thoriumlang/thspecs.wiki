@@ -1,5 +1,5 @@
 # Operators
-Thorium defines several operators that are automatically mapped to [methods](Methods) with a specific signature. Using these operators has the same effect as calling the corresponding method and every class is free to implement any of these method with the behavior they want. There are two types of operators:
+Thorium defines several operators that are automatically mapped to [methods](Methods) with a specific signature and provides a user friendly way to use them (understand: syntactic sugar). Using these operators has the same effect as calling the corresponding method and every class is free to implement any of these method with the behavior they want. There are two types of operators:
 * monadic operators
 * binary operators
 
