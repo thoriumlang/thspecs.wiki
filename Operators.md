@@ -7,6 +7,7 @@ Thorium defines several operators that are automatically mapped to [methods](Met
 Monadic operators are all prefix operators, i.e. they are placed on then left of their operand. The monadic operators and the method they correspond to are:
 * `!` : `not()`
 * `$` : `str()`
+* `~` : `cmpl()`
 
 `a = !b` is then a syntactic sugar for `a = b.not()`. This means than `b`'s type must declare a method named `not` that takes no parameters and returning a value of whatever type it wants (`a` will be of that return type).
 
@@ -16,21 +17,38 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `>=`  : `ge(.)`
 * `<`   : `lt(.)`
 * `<=`  : `le(.)`
-* `==`  : `eq(.)`
-* `!=`  : `neq(.)`
 * `<=>` : `cmp(.)`
+* `<>`  : `diff(.)`
+* `==`  : `eq(.)`
+* `!=`  : `neq(.)` - if not implemented falls back to `!eq(.)`
+* `===` : `is(.)`
+* `!==` : `nis(.)` - if not implemented falls back to `!is(.)`
+* `=~`  : `match(.)`
+* `~~`  : `find(.)`
+* `!~`  : `nmatch(.)` - if not implemented falls back to `!match(.)`
+* `<<`  : `lshift(.)`
+* `>>`  : `rshift(.)`
+* `->`  : `pull(.)`
+* `<-`  : `put(.)`
+* `->?` : `in(.)`
+* `!>?` : `nin(.)` - if not implemented falls back to `!in(.)`
+* `?!?` : `wtf(.)`
 * `+`   : `add(.)`
 * `-`   : `sub(.)`
 * `*`   : `mul(.)`
+* `**`  : `pow(.)`
 * `/`   : `div(.)`
+* `\`   : `idiv(.)`
 * `%`   : `mod(.)`
-* `^`   : `pow(.)`
 * `&&`  : `and(.)`
-* `!&`  : `nand(.)`
+* `!&`  : `nand(.)` - if not implemented falls back to `!and(.)`
 * `||`  : `or(.)`
-* `!|`  : `nor(.)`
+* `!|`  : `nor(.)`  - if not implemented falls back to `!or(.)`
 * `^^`  : `xor(.)`
+* `!^`  : `nxor(.)` - if not implemented falls back to `!xor(.)`
 * `..`  : `gen(.)`
+* `^`   : `hat(.)`
+* `*.`  : `forEach(.)`
 
 `c = a > b` is then a syntactic sugar for `a.gt(b)`.  This means than `a`'s type must declare a method named `gt` that takes a single parameters of `b`'s type and returning a value of whatever type it wants (`c` will be of that return type).
 
