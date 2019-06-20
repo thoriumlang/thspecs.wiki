@@ -25,6 +25,6 @@ identity : Integer = (Integer i) -> i;
 
 # Visibility
 Method are always implemented within a [Class](Class). They have different visibility:
-* `private`: (default) the method is only visible within its enclosing [Class](Class);
+* `private`: (default) the method is only visible within its enclosing [class](Class);
 * `public`: the method is visible from anywhere;
-* `namespace`: the method is visible from anywhere in (or below) its [Namespace](Namespace).
+* `namespace`: the method is visible from anywhere in (or below) its [namespace](Namespace).
