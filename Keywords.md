@@ -1,9 +1,9 @@
 # List of keywords
 * `as`: [Namespaces](Namespaces)
 * `class`: [Classes](Classes)
-* `namespace`: [Classes](Classes), [Methods](Methods), [Types](Types), [Variables](Variables)
-* `private`: [Classes](Classes), [Methods](Methods), [Types](Types), [Variables](Variables)
-* `public`: [Classes](Classes), [Methods](Methods), [Types](Types), [Variables](Variables)
+* `namespace`: [Methods](Methods)
+* `private`: [Classes](Classes), [Methods](Methods), [Types](Types)
+* `public`: [Classes](Classes), [Methods](Methods), [Types](Types)
 * `return`: [Methods](Methods)
 * `type`: [Types](Types)
 * `use`: [Namespaces](Namespaces)
