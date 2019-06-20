@@ -61,22 +61,22 @@ this creates a new instance of `BlogPost`.
 # Anonymous classes
 Similarly to automatic types, one can create automatic classes (aka anonymous classes). To to so, one have to instantiate a type:
 ```
-post = Post() {
+post = Post {
   title() { ... }
-};
+}();
 ```
 Remember, you have to implement all methods from the instantiates type. As class inheritance is not supported, this means that while instantiate an anonymous class from a automatic type is valid, one have to implement all its methods:
 ```
-post = BlogPost() {
+post = BlogPost {
   title() { ... }
   text() { ... }
-};
+}();
 ```
 
 Of course, constructors are available to anonymous classes as well and are used as such:
 ```
-post = Post(title) {
+post = Post {
   Post(title : String) { ... }
   title() { ... }
-};
+}(title);
 ```
