@@ -1,7 +1,7 @@
 * [Types](Types)
 * [Classes](Classes)
 * [Methods](Methods)
-* [Operatory](Operators)
+* [Operators](Operators)
 * [Variables](Variables)
 * [Namepsace](Namespace)
 * Enums
