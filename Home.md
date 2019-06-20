@@ -5,7 +5,8 @@
 * [Variables](Variables)
 * [Namepsace](Namespace)
 * Enums
-* Symbols
 * Exceptions
 * Data structures
+* Flow control
+* Generics
 * [Keywords](Keywords)
