@@ -1,4 +1,4 @@
-A class is an implementation of a type:
+A class is an implementation of a [type](Types):
 ```
 type Post {
   title() : String;
