@@ -18,7 +18,7 @@ type Number : Integer & Float {
   eq(Number) : Boolean;
 }
 ```
-`Number` gets `add(Float)`, `add(Integer)` and `eq(Number)`.
+`Number` gets `add(Float)`, `add(Integer)` and `eq(Number)`. Think of it as "a number is both an integer and a float", hence the and-looking symbol `&`.
 
 With intersection (`|`), the subtype only gets the common parts of the supertypes:
 ```
@@ -27,4 +27,4 @@ type Number : Integer | Float {
   integer() : Integer;
 }
 ```
-Here, only `float()` and `integer()` are defined for type `Number`.
+Here, only `float()` and `integer()` are defined for type `Number`. Obviously this does not seem very useful and probably isn't. It makes sense in the context of inferred or return types. For instance, the return type of a [method](Methods) that returns sometimes a `Float` and sometimes an `Integer` would be `Float | Integer`. Think of it as "the value is either a float or an integer", hence the or-looking symbol `|`.
