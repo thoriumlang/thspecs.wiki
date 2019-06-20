@@ -1,3 +1,4 @@
+# Types
 To create a new type, use the `type` keyword:
 ```
 type Integer {
