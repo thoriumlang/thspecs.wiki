@@ -1,3 +1,4 @@
+# Introduction
 A class is an implementation of a [type](Types):
 ```
 type Post {
@@ -22,8 +23,55 @@ class BlogPost : Post {
 ```
 See [Methods](Methods) for more information about how to implement them.
 
-When declaring a class, an automatic type with same name is created. This automatic type contains all the public method of the class it derives from.
+# Automatic types
+When declaring a class, an automatic type with the same name is created. This automatic type contains all the non-private method of the class it derives from, with the same visibility.
 
 This means that the `BlogPost` class defined above implements an automatic type `BlogPost` with the methods `title()` and `text()`.
 
-Note that a class cannot inherit code from another class, only it's type (i.e. public methods).
+# Class inheritance
+A class can not inherit code from another class, only it's type (i.e. non-private methods). This means that the following is valid and forces the implementation to implement all non-private method from `BlogPost` with at least the same visibility (a `namespace` method can be implemented as a `public` one):
+```
+class CachedBlogPost : BlogPost {
+  title() { ... }
+  text() { ... }
+}
+```
+
+# Constructor
+As for Java, a constructor method can be implemented: it has the same name as the class and its visibility can be `private`, `namespace` or `public`:
+```
+class BlogPost : Post {
+  BlogPost() { ... }
+  title() { ... }
+}
+```
+
+# Instantiating
+To instantiate a class there is no keyword. Only call its constructor as such:
+```
+BlogPost();
+```
+this creates a new instance of `BlogPost`.
+
+# Anonymous classes
+Similarly to automatic types, one can create automatic classes (aka anonymous classes). To to so, one have to instantiate a type:
+```
+Post() {
+  title() { ... }
+}
+```
+Remember, you have to implement all methods from the instantiates type. As class inheritance is not supported, this means that while instantiate an anonymous class from a automatic type is valid, one have to implement all its methods:
+```
+BlogPost() {
+  title() { ... }
+  text() { ... }
+}
+```
+
+Of course, constructors are available to anonymous classes as well and are used as such:
+```
+Post(title) {
+  Post(title : String) { ... }
+  title() { ... }
+}
+```
