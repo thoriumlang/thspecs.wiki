@@ -41,6 +41,7 @@ type Boolean {
   not() : Boolean;
   and(Boolean) : Boolean;
 }
+
 a = true;
 b = false;
 ```
