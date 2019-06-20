@@ -17,7 +17,7 @@ The type or class defined in `Integer.th` belongs to namespace `org.thoriumlang.
 
 If a `.throot` file was present in `/home/thlang/projects/example/org/thoriumlang`, the namespace would have been `example`.
 
-When depending on a type/class from another namespace, one need to explicitly declaring it. Similarly to Java, we have a `use` keyword for that:
+When depending on a type/class from another namespace, one need to explicitly declare it. Similarly to Java, we have a `use` keyword for that:
 ```
 use org.thoriumlang.example.Integer;
 ```
