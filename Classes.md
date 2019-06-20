@@ -1,4 +1,20 @@
+A class is an implementation of a type:
 ```
+type Post {
+  title() : String;
+}
 class BlogPost : Post {
+  ...
 }
 ```
+Here, `BlogPost` is of type `Post` and must implement all it's methods.
+
+To implement a method:
+```
+class BlogPost : Post {
+  title() {
+    return title;
+  }
+}
+```
+See [Methods](Methods) for more information about how to implement them.
