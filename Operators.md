@@ -11,7 +11,7 @@ Monadic operators are all prefix operators, i.e. they are placed on then left of
 `a = !b` is then a syntactic sugar for `a = b.not()`.
 
 ## Binary operators
-Monadic operators are all infix operators, i.e. are placed between their operands. The monadic operators and the method they correspond to are:
+Monadic operators are all infix operators, i.e. are placed between their operands. The binary operators and the method they correspond to are:
 * `>`   : `gt(.)`
 * `>=`  : `ge(.)`
 * `<`   : `lt(.)`
