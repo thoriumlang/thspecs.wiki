@@ -21,3 +21,8 @@ When depending on a type/class from another namespace, one need to explicitly de
 ```
 use org.thoriumlang.example.Integer;
 ```
+Now, `Integer` is usable from the file. In case of name clashing between two types/classes from different namespaces, we can locally rename them as such:
+```
+use org.thiriumlang.example.Integer as RenamedInteger;
+```
+Now, we can use `RenamedInteger` for `Integer`. Using `Integer` is not possible.
