@@ -26,3 +26,16 @@ Now, `Integer` is usable from the file. In case of name clashing between two typ
 use org.thiriumlang.example.Integer as RenamedInteger;
 ```
 Now, we can use `RenamedInteger` for `Integer`. Using `Integer` is not possible.
+
+One can import (and rename if needed) several types/classes from the same package like so:
+```
+use org.thiriumlang.example.{
+  Integer as RenamedInteger,
+  Float
+};
+```
+
+Finally, one can import everything from a package with the `*`:
+```
+use org.thiriumlang.example.*
+```
