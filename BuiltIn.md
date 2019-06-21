@@ -25,12 +25,4 @@ class None {
   is(Type t) { return ...; }
   match(?) { return ...; }
 }
-
-class Any {
-  hash() { return 0; }
-  str() { return "Any#0"; }
-  eq(Object o) { return false; }
-  is(Type t) { return ...; }
-  match(?) { return ...; }
-}
 ```
