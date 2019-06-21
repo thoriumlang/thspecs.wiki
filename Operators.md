@@ -33,6 +33,8 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `<-`  : `put(.)`
 * `->?` : `in(.)`
 * `!>?` : `nin(.)` - if not implemented falls back to `!in(.)`
+* `::`  : `as(.)`
+* `<->` : `convert(.)`
 * `?!?` : `wtf(.)`
 * `+`   : `add(.)`
 * `-`   : `sub(.)`
