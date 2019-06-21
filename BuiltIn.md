@@ -20,7 +20,7 @@ type Class : Object {
 class None {
   hash() { return 0; }
   str() { return "None#0"; }
-  eq(Object o) { return false; }
+  eq(Object o) { return o.eq(None()); }
   is(Type t) { return ...; }
   match(?) { return ...; }
 }
