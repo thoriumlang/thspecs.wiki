@@ -8,6 +8,7 @@ Monadic operators are all prefix operators, i.e. they are placed on then left of
 * `!` : `not()`
 * `$` : `str()`
 * `~` : `cmpl()`
+* `#` : `hash()`
 
 `a = !b` is then a syntactic sugar for `a = b.not()`. This means than `b`'s type must declare a method named `not` that takes no parameters and returning a value of whatever type it wants (`a` will be of that return type).
 
