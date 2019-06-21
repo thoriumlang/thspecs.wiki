@@ -65,3 +65,6 @@ b = false;
 ```
 * The expression `a && !b` is equivalent to `a.and(b.not())` and is valid;
 * The expression `a + b` is equivalent to `a.add(b)` and is not valid (the `Boolean` type does not have an `add` method taking a `Boolean` as parameter).
+
+# Precedence
+TODO
