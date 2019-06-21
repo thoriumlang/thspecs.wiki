@@ -1,15 +1,14 @@
 # (draft) Types
 ```
-type Type {
-  
-}
-
-type Object : Type {
+type Object {
   hash() : Integer;
   str() : String;
   is(Type) : Boolean;
   eq(Object) : Boolean;
   match(Object) : Boolean;
+}
+
+type Type : Object {
 }
 
 type Class : Object {
