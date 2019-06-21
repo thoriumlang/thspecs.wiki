@@ -3,7 +3,8 @@
 * [Methods](Methods)
 * [Operators](Operators)
 * [Variables](Variables)
-* [Namepsace](Namespace)
+* [Namespace](Namespace)
+* [BuiltIn](BuiltIn)
 * Enums
 * Exceptions
 * Data structures
