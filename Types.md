@@ -40,3 +40,6 @@ type Number : Integer | Float {
 }
 ```
 Here, only `float()` and `integer()` are defined for type `Number`. Obviously this does not seem very useful and probably isn't. It makes sense in the context of inferred or return types. For instance, the return type of a [method](Methods) that returns sometimes a `Float` and sometimes an `Integer` would be `Float | Integer`. Think of it as "the value is either a float or an integer", hence the or-looking symbol `|`.
+
+# (draft) Built-in types
+See [built-in](BuiltIn)
