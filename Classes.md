@@ -80,3 +80,12 @@ post = Post {
   title() { ... }
 }(title);
 ```
+
+# (draft) Default methods
+Every class automatically implements the [built-in](BuiltIn) `Object` type. Its methods are defined as follow:
+* `hash()`: returns the object's hash code;
+* `str()`: returns the class name, followed by a "#", followed by the result of `hash()`. For instance: `BlogPost#87364`;
+* `is(Type)` returns `true` if the object implements the provided type;
+* `eq(Object)` returns `true` if both objects are the same object;
+* `match(Object)` returns `true` if the provided parameter (`p`) implements type `Type` (i.e. if `p.is(Type)` returns `true`) and if the object `o` implements that type (i.e. if `o.is(p)` returns `true`).
+
