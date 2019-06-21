@@ -24,8 +24,8 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `===` : `is(.)`
 * `!==` : `nis(.)` - if not implemented falls back to `!is(.)`
 * `=~`  : `match(.)`
-* `~~`  : `find(.)`
 * `!~`  : `nmatch(.)` - if not implemented falls back to `!match(.)`
+* `~~`  : `find(.)`
 * `<<`  : `lshift(.)`
 * `>>`  : `rshift(.)`
 * `->`  : `pull(.)`
