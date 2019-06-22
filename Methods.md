@@ -17,10 +17,36 @@ identity(Integer i) : Integer {
 }
 ```
 
+If the method's body only consists of one statement (as for the `identity` method above), the definition can be rewritten as:
+```
+identity(Integer i) : Integer => i;
+identity(Integer i) => i;
+```
+The `=> $` is expanded to `{ return $; }`.
+
 An alternative way is to assign it to a constant:
 ```
-identity = (Integer i) -> i;
-identity : Integer = (Integer i) -> i;
+identity = (Integer i) => i;
+identity : Integer = (Integer i) => i;
+```
+
+To sum up, all the following are identical:
+```
+identity(Integer i) : Integer {
+  return i;
+}
+
+identity(Integer i) {
+  return i;
+}
+
+identity(Integer i) : Integer => i;
+
+identity(Integer i) => i;
+
+identity = (Integer i) => i;
+
+identity : Integer = (Integer i) => i;
 ```
 
 # Visibility
