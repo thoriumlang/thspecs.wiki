@@ -8,20 +8,25 @@ type Object {
   match(Object) : Boolean;
 }
 
-type Type : Object {
-}
-
 type Class : Object {
 }
 ```
 
 # (draft) Classes
 ```
+class Type {
+  hash() => ...
+  str() => type's name
+  eq(Object o) => o is of type Type and o == this
+  is(Type t) => ...
+  match(?) => ...
+}
+
 class None {
-  hash() { return 0; }
-  str() { return "None#0"; }
-  eq(Object o) { return o.eq(None()); }
-  is(Type t) { return ...; }
-  match(?) { return ...; }
+  hash() => 0;
+  str() => "None#0";
+  eq(Object o) => o == none;
+  is(Type t) => t == None || t == Object;
+  match(?) => ...;
 }
 ```
