@@ -10,4 +10,5 @@
 * Data structures
 * Flow control
 * Generics
+* [Lambdas](Lambdas)
 * [Keywords](Keywords)
