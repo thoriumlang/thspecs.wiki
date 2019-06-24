@@ -5,11 +5,11 @@ A type is the public signature every [class](Classes) exposes. There is no class
 To create a new type, use the `type` keyword:
 ```
 type Integer {
-  add(Integer) : Integer;
+  add(Integer): Integer;
 }
 
 type Float {
-  add(Float) : Float;
+  add(Float): Float;
 }
 ```
 We create two types, `Float` and `Integer`. `Float` declares a method `add` that takes a `Float` as its only parameter and returns a `Float`.
@@ -25,8 +25,8 @@ One can create a new type based on existing types. There are two ways of combini
 ## Union
 Using union (`&`), the subtype gets everything from the supertypes. Union looks like interfaces multiple inheritance in Java:
 ```
-type Number : Integer & Float {
-  eq(Number) : Boolean;
+type Number: Integer & Float {
+  eq(Number): Boolean;
 }
 ```
 `Number` gets `add(Float)`, `add(Integer)` and `eq(Number)`. Think of it as "a number is both an integer and a float", hence the and-looking symbol `&`.
@@ -34,9 +34,9 @@ type Number : Integer & Float {
 ## Intersection
 With intersection (`|`), the subtype only gets the common parts of the supertypes:
 ```
-type Number : Integer | Float {
-  float() : Float;
-  integer() : Integer;
+type Number: Integer | Float {
+  float(): Float;
+  integer(): Integer;
 }
 ```
 Here, only `float()` and `integer()` are defined for type `Number`. Obviously this does not seem very useful and probably isn't. It makes sense in the context of inferred or return types. For instance, the return type of a [method](Methods) that returns sometimes a `Float` and sometimes an `Integer` would be `Float | Integer`. Think of it as "the value is either a float or an integer", hence the or-looking symbol `|`.
