@@ -17,16 +17,16 @@ type Class : Object {
 class Type {
   hash() => ...
   str() => type's name
-  eq(Object o) => o is of type Type and o == this
-  is(Type t) => ...
+  eq(o: Object) => o is of type Type and o == this
+  is(t: Type) => ...
   match(?) => ...
 }
 
 class None {
   hash() => 0;
   str() => "None#0";
-  eq(Object o) => o == none;
-  is(Type t) => t == None || t == Object;
+  eq(o: Object) => o == none;
+  is(t: Type) => t == None || t == Object;
   match(?) => ...;
 }
 ```
