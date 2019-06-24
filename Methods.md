@@ -6,47 +6,47 @@ Unlike Java, there is no "void" methods: every method must return something, eve
 # Implementation
 Here is how to implement a method:
 ```
-identity(i : Integer) {
+identity(i: Integer) {
   return i;
 }
 ```
 As you can see, there is no return type. This is because we can infer what the returns type is from what is returned. If we want to force it and fail if one return statement returns an unexpected type, we can do it like so:
 ```
-identity(i : Integer) : Integer {
+identity(i: Integer): Integer {
   return i;
 }
 ```
 
 If the method's body only consists of one statement (as for the `identity` method above), the definition can be rewritten as:
 ```
-identity(i : Integer) : Integer => i;
-identity(i : Integer) => i;
+identity(i: Integer): Integer => i;
+identity(i: Integer) => i;
 ```
 The `=> $` is expanded to `{ return $; }`.
 
 An alternative way is to assign it to a constant:
 ```
-identity = (i : Integer) => i;
-identity : Integer = (i : Integer) => i;
+identity = (i: Integer) => i;
+identity: Integer = (i: Integer) => i;
 ```
 
 To sum up, all the following are identical:
 ```
-identity(i : Integer) : Integer {
+identity(i: Integer) : Integer {
   return i;
 }
 
-identity(i : Integer) {
+identity(i: Integer) {
   return i;
 }
 
-identity(i : Integer) : Integer => i;
+identity(i: Integer): Integer => i;
 
-identity(i : Integer) => i;
+identity(i: Integer) => i;
 
-identity = (i : Integer) => i;
+identity = (i: Integer) => i;
 
-identity : Integer = (i : Integer) => i;
+identity: Integer = (i: Integer) => i;
 ```
 
 # Visibility
