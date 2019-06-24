@@ -32,3 +32,6 @@ class None {
 ```
 
 # (draft) Constants
+* `true`
+* `false`
+* `none`
