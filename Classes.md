@@ -2,17 +2,17 @@
 A class is an implementation of a [type](Types):
 ```
 type Post {
-  title() : String;
+  title(): String;
 }
-class BlogPost : Post {
+class BlogPost: Post {
   ...
 }
 ```
-Here, `BlogPost` is of type `Post` and must implement all it's methods.
+Here, `BlogPost` is of type `Post` and must implement all its methods.
 
 To implement a method:
 ```
-class BlogPost : Post {
+class BlogPost: Post {
   title() {
     return title;
   }
@@ -36,7 +36,7 @@ This means that the `BlogPost` class defined above implements an automatic type 
 # Class inheritance
 A class can not inherit code from another class, only it's type (i.e. non-private methods). This means that the following is valid and forces the implementation to implement all non-private method from `BlogPost` with at least the same visibility (a `namespace` method can be implemented as a `public` one):
 ```
-class CachedBlogPost : BlogPost {
+class CachedBlogPost: BlogPost {
   title() { ... }
   text() { ... }
 }
@@ -45,7 +45,7 @@ class CachedBlogPost : BlogPost {
 # Constructor
 As for Java, a constructor method can be implemented: it has the same name as the class and its visibility can be `private`, `namespace` or `public`:
 ```
-class BlogPost : Post {
+class BlogPost: Post {
   BlogPost() { ... }
   title() { ... }
 }
@@ -76,7 +76,7 @@ post = BlogPost {
 Of course, constructors are available to anonymous classes as well and are used as such:
 ```
 post = Post {
-  Post(title : String) { ... }
+  Post(title: String) { ... }
   title() { ... }
 }(title);
 ```
