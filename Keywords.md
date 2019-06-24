@@ -1,4 +1,5 @@
 # List of keywords
+* `_`: [Methods](Methods)
 * `as`: [Namespaces](Namespaces)
 * `class`: [Classes](Classes)
 * `namespace`: [Methods](Methods)
@@ -9,4 +10,3 @@
 * `use`: [Namespaces](Namespaces)
 * `val`: [Variables](Variables)
 * `var`: [Variables](Variables)
-* `_`: [Methods](Methods)
