@@ -49,6 +49,15 @@ identity = (i: Integer) => i;
 identity: Integer = (i: Integer) => i;
 ```
 
+# Unused parameter
+If you don't want to use one of the method's parameter, you can use the `_` reserved keyword as a placeholder. For instance:
+```
+multiplyByZero(_: Integer) {
+  return 0;
+}
+```
+You can use as many `_` as you want in a method's signature.
+
 # Visibility
 Method are always implemented within a [Class](Class). They have different visibility:
 * `private`: (default) the method is only visible within its enclosing [class](Class);
