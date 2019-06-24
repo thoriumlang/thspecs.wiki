@@ -30,3 +30,5 @@ class None {
   match(?) => ...;
 }
 ```
+
+# (draft) Constants
