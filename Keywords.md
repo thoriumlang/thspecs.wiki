@@ -9,4 +9,4 @@
 * `use`: [Namespaces](Namespaces)
 * `val`: [Variables](Variables)
 * `var`: [Variables](Variables)
-* `_`: [Lambdas](Lambdas)
+* `_`: [Methods](Methods)
