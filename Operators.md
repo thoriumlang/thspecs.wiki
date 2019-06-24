@@ -59,8 +59,8 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 Given these definitions:
 ```
 type Boolean {
-  not() : Boolean;
-  and(Boolean) : Boolean;
+  not(): Boolean;
+  and(Boolean): Boolean;
 }
 
 a = true;
