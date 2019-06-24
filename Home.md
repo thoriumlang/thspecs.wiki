@@ -5,8 +5,9 @@
 * [Variables](Variables)
 * [Namespace](Namespace)
 * [BuiltIn](BuiltIn)
-* Enums
+* Enums / Symbols
 * Exceptions
+* Pattern Matching
 * Data structures
 * Flow control
 * Generics
