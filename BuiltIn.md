@@ -24,7 +24,7 @@ class Type {
 
 class None {
   hash() => 0;
-  str() => "None#0";
+  str() => "None";
   eq(o: Object) => o == none;
   is(t: Type) => t == None || t == Object;
   match(?) => ...;
