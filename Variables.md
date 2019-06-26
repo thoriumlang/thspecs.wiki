@@ -8,7 +8,7 @@ pi = 3.14;
 ```
 Here, we declare a constant named `pi` with value `3.14` of type `Float` (it has been inferred from the value). The complete declaration would be:
 ```
-val pi : Float = 3.14;
+val pi: Float = 3.14;
 ```
 One could have defined it as `Number` as well (as `Number : Float & Integer`), but `String` would be invalid.
 
@@ -25,7 +25,7 @@ Some example are:
 ```
 var age = 33;
 age = 34;
-var average : Float = 42;
+var average: Float = 42;
 average = 56.43;
 ```
 Here, `age` is of type `Integer` and writing `age = 33.5` would be invalid.
