@@ -10,7 +10,7 @@ Monadic operators are all prefix operators, i.e. they are placed on then left of
 * `~` : `cmpl()`
 * `#` : `hash()`
 
-`a = !b` is then a syntactic sugar for `a = b.not()`. This means than `b`'s type must declare a method named `not` that takes no parameters and returning a value of whatever type it wants (`a` will be of that return type).
+`a = !b` is then a syntactic sugar for `a = b.not()`. This means that `b`'s type must declare a method named `not` that takes no parameters and returning a value of whatever type it wants (`a` will be of that return type). Note that `b.!()` is not valid.
 
 ## Binary operators
 Monadic operators are all infix operators, i.e. are placed between their operands. The binary operators and the method they correspond to are:
@@ -54,7 +54,7 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `*.`  : `foreach(.)`
 * `!!`  : `apply(.)`
 
-`c = a > b` is then a syntactic sugar for `a.gt(b)`.  This means than `a`'s type must declare a method named `gt` that takes a single parameters of `b`'s type and returning a value of whatever type it wants (`c` will be of that return type).
+`c = a > b` is then a syntactic sugar for `a.gt(b)`.  This means than `a`'s type must declare a method named `gt` that takes a single parameters of `b`'s type and returning a value of whatever type it wants (`c` will be of that return type). Note that `a.>(b)` is not valid.
 
 # Example
 Given these definitions:
