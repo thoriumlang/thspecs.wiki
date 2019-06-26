@@ -18,5 +18,9 @@ r = Case(v)
 ## `.*` Multi method call
 `r = a .* str();` is expanded to
 ```
+r = a *. (e => $e);
+```
+which, in turn, is:
+```
 r = a.foreach(e => e.str());
 ```
