@@ -51,6 +51,18 @@ class BlogPost: Post {
 }
 ```
 
+A constructor without boby assigns all its parameters to class attributes, by name.
+```
+BlogPost(title: String, content: String);
+```
+is equivalent to
+```
+BlogPost(title: String, content: String) {
+  this.title = title;
+  this.content = content;
+}
+```
+
 # Instantiating
 To instantiate a class there is no keyword. Only call its constructor as such:
 ```
