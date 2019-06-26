@@ -18,7 +18,7 @@ r = Case(v)
 ## `.*` Multi method call
 `r = a .* str();` is expanded to
 ```
-r = a *. (e => $e);
+r = a *. (e => e.str());
 ```
 which, in turn, is:
 ```
