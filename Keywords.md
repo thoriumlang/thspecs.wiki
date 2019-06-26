@@ -6,6 +6,7 @@
 * `private`: [Classes](Classes), [Methods](Methods), [Types](Types)
 * `public`: [Classes](Classes), [Methods](Methods), [Types](Types)
 * `return`: [Methods](Methods)
+* `this`: [Methods](Methods)
 * `type`: [Types](Types)
 * `use`: [Namespaces](Namespaces)
 * `val`: [Variables](Variables)
