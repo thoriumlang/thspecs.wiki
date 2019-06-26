@@ -11,4 +11,5 @@
 * Data structures
 * Flow control
 * Generics
+* [Sugar](Sugar)
 * [Keywords](Keywords)
