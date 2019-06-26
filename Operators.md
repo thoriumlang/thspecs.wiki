@@ -51,7 +51,8 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `!^`  : `nxor(.)` - if not implemented falls back to `!xor(.)`
 * `..`  : `gen(.)`
 * `^`   : `hat(.)`
-* `*.`  : `forEach(.)`
+* `*.`  : `foreach(.)`
+* `!!`  : `apply(.)`
 
 `c = a > b` is then a syntactic sugar for `a.gt(b)`.  This means than `a`'s type must declare a method named `gt` that takes a single parameters of `b`'s type and returning a value of whatever type it wants (`c` will be of that return type).
 
@@ -71,3 +72,15 @@ b = false;
 
 # Precedence
 TODO
+
+# Misc.
+* `(,)` : method parameters
+* `{,}` : block definition
+* `=>`  : anonymous function definition
+* `.`   : method call
+* `@`   : class-scope shortcut, see [sugar](Sugar)
+* `?`   : optional modifier, see [sugar](Sugar)
+* `.?`  : safe method call, see [sugar](Sugar)
+* `.*`  : multi method call, see [sugar](Sugar)
+
+
