@@ -23,6 +23,12 @@ class BlogPost: Post {
 ```
 See [Methods](Methods) for more information about how to implement them.
 
+# Attributes
+Attributes are class variables. They work almost the same way as [method](Methods] variables, with some differences:
+* the type is mandatory;
+* they can be annotated with the `delegate` [keyword](Keywords): any unimplemented method that is present in any of the class's types will be dispatched to it;
+* `val` (i.e. constants) might not be initialized when declared. In that case a constructor must set a value.
+
 # Visibility
 Classes can have different visibility:
 * `private`: (default) the class is only visible within its enclosing [namespace](Namespaces);
@@ -94,10 +100,4 @@ post = Post {
 ```
 
 # (draft) Default methods
-Every class automatically implements the [built-in](BuiltIn) `Object` type. Its methods are defined as follow:
-* `hash()`: returns the object's hash code;
-* `str()`: returns the class name, followed by a "#", followed by the result of `hash()`. For instance: `BlogPost#87364`;
-* `is(Type)` returns `true` if the object implements the provided type;
-* `eq(Object)` returns `true` if both objects are the same object;
-* `match(Object)` returns `true` if the provided parameter (`p`) implements type `Type` (i.e. if `p.is(Type)` returns `true`) and if the object `o` implements that type (i.e. if `o.is(p)` returns `true`).
-
+Every class automatically implements the [built-in](BuiltIn) `Object` type.
