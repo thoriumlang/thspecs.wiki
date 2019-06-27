@@ -48,6 +48,16 @@ class CachedBlogPost: BlogPost {
 }
 ```
 
+That being said, you can achieve a kind of inheritance using composition and the `delegate` keyword:
+```
+class PositiveInteger: Integer {
+  i: Integer delegate *;
+  PositiveInteger(i: Integer);
+}
+```
+Here, all methods form in `Integer` interface implemented by `i` will be forwarded to `i`.
+
+
 # Constructor
 As for Java, a constructor method can be implemented: it has the same name as the class and its visibility can be `private`, `namespace` or `public`:
 ```
