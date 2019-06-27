@@ -42,7 +42,7 @@ type Class : Object {
 # (draft) Classes
 ```
 class Type {
-  hash()           => ...
+  hash()           => #str()
   str()            => type's name
   eq(o: Object)    => default
   is(t: Type)      => default
