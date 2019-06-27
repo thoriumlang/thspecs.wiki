@@ -19,7 +19,8 @@ type Object {
    */
   is(Type)      : Boolean;
 
-  /** Returns whether the object is equal to another one.
+  /**
+   * Returns whether the object is equal to another one.
    * Default implementation returns true when both object are physically the same (i.e. same instance).
    */
   eq(Object)    : Boolean;
@@ -43,9 +44,9 @@ type Class : Object {
 class Type {
   hash()           => ...
   str()            => type's name
-  eq(o: Object)    => o is of type Type and o == this
-  is(t: Type)      => ...
-  match(o: Object) => ...
+  eq(o: Object)    => default
+  is(t: Type)      => default
+  match(o: Object) => eq()
 }
 
 class None {
