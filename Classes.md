@@ -55,8 +55,7 @@ class PositiveInteger: Integer {
   PositiveInteger(i: Integer);
 }
 ```
-Here, all methods form in `Integer` interface implemented by `i` will be forwarded to `i`.
-
+Here, all methods from in the `Integer` interface that `PositiveInteger` must implement but for which it does not provide any implementation, and that are implemented by `i` will be forwarded to `i`.
 
 # Constructor
 As for Java, a constructor method can be implemented: it has the same name as the class and its visibility can be `private`, `namespace` or `public`:
@@ -67,7 +66,7 @@ class BlogPost: Post {
 }
 ```
 
-A constructor without boby assigns all its parameters to class attributes, by name.
+A constructor without body assigns all its parameters to class attributes, by name.
 ```
 BlogPost(title: String, content: String);
 ```
@@ -87,13 +86,13 @@ post = BlogPost();
 this creates a new instance of `BlogPost`.
 
 # Anonymous classes
-Similarly to automatic types, one can create automatic classes (aka anonymous classes). To to so, one have to instantiate a type:
+Similarly to automatic types, one can instanciate anonymous classes. To to so, one have to instantiate a type:
 ```
 post = Post {
   title() { ... }
 }();
 ```
-Remember, you have to implement all methods from the instantiates type. As class inheritance is not supported, this means that while instantiate an anonymous class from a automatic type is valid, one have to implement all its methods:
+Remember, you have to implement all methods from the instantiates type. As class inheritance is not supported, this means that while instantiate an anonymous class from a automatic type is valid, one have to implement all its methods, or to delegate them to one or several of its attributes:
 ```
 post = BlogPost {
   title() { ... }
@@ -109,5 +108,5 @@ post = Post {
 }(title);
 ```
 
-# (draft) Default methods
+# Default methods
 Every class automatically implements the [built-in](BuiltIn) `Object` type.
