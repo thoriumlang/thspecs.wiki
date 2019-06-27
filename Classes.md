@@ -24,7 +24,8 @@ class BlogPost: Post {
 See [Methods](Methods) for more information about how to implement them.
 
 # Attributes
-Attributes are class variables. They work almost the same way as [method](Methods] variables, with some differences:
+Attributes are class variables. They work almost the same way as [method](Methods] variables, with some properties:
+* they are always private;
 * the type is mandatory;
 * they can be annotated with the `delegate` [keyword](Keywords): any unimplemented method that is present in any of the class's types will be dispatched to it;
 * `val` (i.e. constants) might not be initialized when declared. In that case a constructor must set a value.
@@ -61,8 +62,7 @@ Here, all methods from in the `Integer` interface that `PositiveInteger` must im
 As for Java, a constructor method can be implemented: it has the same name as the class and its visibility can be `private`, `namespace` or `public`:
 ```
 class BlogPost: Post {
-  BlogPost() { ... }
-  title() { ... }
+  BlogPost(title: String, content: String) { ... }
 }
 ```
 
@@ -76,6 +76,27 @@ BlogPost(title: String, content: String) {
   this.title = title;
   this.content = content;
 }
+```
+A constructor always returns a value of the type it constructs. This means that `X(...).is(X)` is always true, not matter what `X` is. This means as well, that constructor cannot return an error (see [Exceptions](Exceptions)). In case you need to perform check and return an error, you have to implement a "factory class":
+```
+BlogPost {
+  title: String;
+  content: String;
+  protected BlogPost(title: String, content: String);
+}
+
+BlogPostFactory {
+  public create(title: String, content: String): BlogPost? {
+    return Case(title, content)
+      .when(title, _ => title.empty(), Error("Title is empty"))
+      .when(_, content => content.empty(), Error("Content is empty"))
+      .otherwise(BlogPost(title, content));
+  }
+}
+
+post = Case(BlogPostFactory().create(...))
+         .when(Error, ...)
+         .otherwise(p => ...);
 ```
 
 # Instantiating
