@@ -15,6 +15,7 @@ type Object {
 
   /**
    * Returns whether the object implements a given type.
+   * Note: is(Object) always returns true.
    */
   is(Type)      : Boolean;
 
@@ -50,8 +51,8 @@ class Type {
 class None {
   hash()           => 0;
   str()            => "none";
-  eq(o: Object)    => o is the same as none
-  is(t: Type)      => t == None || t == Object;
+  eq(o: Object)    => default
+  is(t: Type)      => default
   match(o: Object) => Case(o)
                         .when(None, true)
                         .otherwise(false);
