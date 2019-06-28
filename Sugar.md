@@ -28,13 +28,3 @@ r2 = Case(a)
        .when(None, none)
        .otherwise(x -> !x);
 ```
-
-## `.*` Multi method call
-`r = a .* str();` is expanded to
-```
-r = a *. (e => e.str());
-```
-which, in turn, is:
-```
-r = a.foreach(e => e.str());
-```
