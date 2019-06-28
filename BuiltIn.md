@@ -34,7 +34,10 @@ type Object {
    */
   match(Object) : Boolean;
 }
+```
+Note that if `a.eq(b)` is true then `a.hash().eq(b.hash())` must be true as well.
 
+```
 type Class : Object {
 }
 ```
