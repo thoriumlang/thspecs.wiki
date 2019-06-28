@@ -30,4 +30,4 @@ r2 = Case(a)
 ```
 
 ## `:` identity function
-`f(:) is expanded to `f(x => x)` and `f(:m())` is expanded to `f(x => x.m())`.
+`f(:)` is expanded to `f(x => x)` and `f(:m())` is expanded to `f(x => x.m())`.
