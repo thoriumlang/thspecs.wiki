@@ -84,5 +84,6 @@ TODO
 * `?.`  : safe method call, see [sugar](Sugar)
 * `@`   : class-scope shortcut, see [sugar](Sugar)
 * `?`   : optional modifier, see [sugar](Sugar)
+* `:`   : identity function, see [sugar](Sugar)
 
 
