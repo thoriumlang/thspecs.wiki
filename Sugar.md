@@ -29,5 +29,5 @@ r2 = Case(a)
        .otherwise(x -> !x);
 ```
 
-## `:` identity function
+## `:` Identity function
 `f(:)` is expanded to `f(x => x)` and `f(:m())` is expanded to `f(x => x.m())`.
