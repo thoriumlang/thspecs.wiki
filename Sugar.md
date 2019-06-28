@@ -28,3 +28,6 @@ r2 = Case(a)
        .when(None, none)
        .otherwise(x -> !x);
 ```
+
+## `:` identity function
+`f(:) is expanded to `f(x => x)` and `f(:m())` is expanded to `f(x => x.m())`.
