@@ -78,6 +78,7 @@ TODO
 # Misc.
 * `(,)` : method parameters
 * `{,}` : block definition
+* `=`   : assignment
 * `=>`  : anonymous function definition
 * `.`   : method call
 * `?.`  : safe method call, see [sugar](Sugar)
