@@ -14,45 +14,47 @@ Monadic operators are all prefix operators, i.e. they are placed on then left of
 
 ## Binary operators
 Monadic operators are all infix operators, i.e. are placed between their operands. The binary operators and the method they correspond to are:
-* `>`   : `gt(.)`
-* `>=`  : `ge(.)`
-* `<`   : `lt(.)`
-* `<=`  : `le(.)`
-* `<=>` : `cmp(.)`
-* `<>`  : `diff(.)`
-* `==`  : `eq(.)`
-* `!=`  : `neq(.)` - if not implemented falls back to `!eq(.)`
-* `===` : `is(.)`
-* `!==` : `nis(.)` - if not implemented falls back to `!is(.)`
-* `=~`  : `match(.)`
-* `!~`  : `nmatch(.)` - if not implemented falls back to `!match(.)`
-* `~~`  : `find(.)`
-* `<<`  : `lshift(.)`
-* `>>`  : `rshift(.)`
-* `->`  : `pull(.)`
-* `<-`  : `put(.)`
-* `->?` : `in(.)`
-* `!>?` : `nin(.)` - if not implemented falls back to `!in(.)`
-* `::`  : `as(.)`
-* `<->` : `convert(.)`
-* `?!?` : `wtf(.)`
-* `+`   : `add(.)`
-* `-`   : `sub(.)`
-* `*`   : `mul(.)`
-* `**`  : `pow(.)`
-* `/`   : `div(.)`
-* `\`   : `idiv(.)`
-* `%`   : `mod(.)`
-* `&&`  : `and(.)`
-* `!&`  : `nand(.)` - if not implemented falls back to `!and(.)`
-* `||`  : `or(.)`
-* `!|`  : `nor(.)`  - if not implemented falls back to `!or(.)`
-* `^^`  : `xor(.)`
-* `!^`  : `nxor(.)` - if not implemented falls back to `!xor(.)`
-* `..`  : `gen(.)`
-* `^`   : `hat(.)`
-* `*.`  : `foreach(.)`
-* `!!`  : `apply(.)`
+* `>`    : `gt(.)`
+* `>=`   : `ge(.)`
+* `<`    : `lt(.)`
+* `<=`   : `le(.)`
+* `<=>`  : `cmp(.)`
+* `<>`   : `diff(.)`
+* `==`   : `eq(.)` - logical equality
+* `!=`   : `neq(.)` - if not implemented falls back to `!eq(.)`
+* `===`  : `same(.)` - physical equality
+* `!==`  : `nsame(.)` - if not implemented falls back to `!nsame(.)`
+* `::`   : `as(.)` - cast
+* `<->`  : `convert(.)`
+* `::?`  : `is(.)` - type
+* `!::?` : `nis(.)` - if not implemented falls back to `!is(.)`
+* `=~`   : `match(.)`
+* `!~`   : `nmatch(.)` - if not implemented falls back to `!match(.)`
+* `~~`   : `find(.)`
+* `<<`   : `lshift(.)`
+* `>>`   : `rshift(.)`
+* `->`   : `pull(.)`
+* `<-`   : `put(.)`
+* `->?`  : `in(.)`
+* `!->?` : `nin(.)` - if not implemented falls back to `!in(.)`
+* `?!?`  : `wtf(.)`
+* `+`    : `add(.)`
+* `-`    : `sub(.)`
+* `*`    : `mul(.)`
+* `**`   : `pow(.)`
+* `/`    : `div(.)`
+* `\`    : `idiv(.)`
+* `%`    : `mod(.)`
+* `&&`   : `and(.)`
+* `!&`   : `nand(.)` - if not implemented falls back to `!and(.)`
+* `||`   : `or(.)`
+* `!|`   : `nor(.)`  - if not implemented falls back to `!or(.)`
+* `^^`   : `xor(.)`
+* `!^`   : `nxor(.)` - if not implemented falls back to `!xor(.)`
+* `..`   : `gen(.)`
+* `^`    : `hat(.)`
+* `*.`   : `foreach(.)`
+* `!!`   : `apply(.)`
 
 `c = a > b` is then a syntactic sugar for `a.gt(b)`.  This means than `a`'s type must declare a method named `gt` that takes a single parameters of `b`'s type and returning a value of whatever type it wants (`c` will be of that return type). Note that `a.>(b)` is valid as well.
 
