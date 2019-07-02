@@ -17,13 +17,13 @@ type Object {
    * Returns whether the object implements a given type.
    * Note: is(Object) always returns true.
    */
-  is(Type)      : Boolean;
+  is(t: Type)      : Boolean;
 
   /**
    * Returns whether the object is equal to another one.
    * Default implementation returns true when both object are physically the same (i.e. same instance).
    */
-  eq(Object)    : Boolean;
+  eq(o: Object)    : Boolean;
 
   /**
    * Returns whether the object matches another one (the pattern). This is useful for pattern matching.
@@ -32,7 +32,7 @@ type Object {
    * - the pattern is a function and applying it on this object returns true;
    * - the pattern is the same instance as this object.
    */
-  match(Object) : Boolean;
+  match(o: Object) : Boolean;
 }
 ```
 Note that if `a.eq(b)` is true then `a.hash().eq(b.hash())` must be true as well.
