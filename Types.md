@@ -5,11 +5,11 @@ A type is the public signature every [class](Classes) exposes. There is no class
 To create a new type, use the `type` keyword:
 ```
 type Integer {
-  add(Integer other): Integer;
+  add(other: Integer): Integer;
 }
 
 type Float {
-  add(Float other): Float;
+  add(other: Float): Float;
 }
 ```
 We create two types, `Float` and `Integer`. `Float` declares a method `add` that takes a `Float` as its only parameter and returns a `Float`.
@@ -29,7 +29,7 @@ type Number: Integer & Float {
   eq(Number): Boolean;
 }
 ```
-`Number` gets `add(Float other)`, `add(Integer other)` and `eq(Number other)`. Think of it as "a number is both an integer and a float", hence the and-looking symbol `&`.
+`Number` gets `add(other: Float)`, `add(other: Integer)` and `eq(other: Number)`. Think of it as "a number is both an integer and a float", hence the and-looking symbol `&`.
 
 ## Intersection
 With intersection (`|`), the subtype only gets the common parts of the supertypes:
