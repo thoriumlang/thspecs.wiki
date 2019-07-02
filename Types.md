@@ -26,7 +26,7 @@ One can create a new type based on existing types. There are two ways of combini
 Using union (`&`), the subtype gets everything from the supertypes. Union looks like interfaces multiple inheritance in Java:
 ```
 type Number: Integer & Float {
-  eq(Number): Boolean;
+  eq(other: Number): Boolean;
 }
 ```
 `Number` gets `add(other: Float)`, `add(other: Integer)` and `eq(other: Number)`. Think of it as "a number is both an integer and a float", hence the and-looking symbol `&`.
