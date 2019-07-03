@@ -16,7 +16,7 @@ We create two types, `Float` and `Integer`. `Float` declares a method `add` that
 
 # Visibility
 Types can have different visibility:
-* `private`: (default) the type is only visible within its enclosing [namespace](Namespaces);
+* `namespace`: (default) the type is only visible within its enclosing [namespace](Namespaces);
 * `public`: the type is visible from anywhere.
 
 # Subtypes
