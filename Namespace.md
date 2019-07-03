@@ -29,7 +29,7 @@ Now, we can use `RenamedInteger` for `Integer`. Using `Integer` is not possible.
 
 One can import (and rename if needed) several types/classes from the same package like so:
 ```
-use org.thiriumlang.example.{
+use org.thoriumlang.example.{
   Integer: RenamedInteger,
   Float
 };
