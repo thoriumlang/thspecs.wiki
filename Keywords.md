@@ -1,6 +1,5 @@
 # List of keywords
 1. `_`: [Methods](Methods)
-1. `as`: [Namespaces](Namespaces)
 1. `class`: [Classes](Classes)
 1. `delegate`: [Classes](Classes)
 1. `false`: [BuiltIn](BuiltIn)
