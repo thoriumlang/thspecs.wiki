@@ -23,14 +23,14 @@ use org.thoriumlang.example.Integer;
 ```
 Now, `Integer` is usable from the file. In case of name clashing between two types/classes from different namespaces, we can locally rename them as such:
 ```
-use org.thiriumlang.example.Integer as RenamedInteger;
+use org.thiriumlang.example.Integer: RenamedInteger;
 ```
 Now, we can use `RenamedInteger` for `Integer`. Using `Integer` is not possible.
 
 One can import (and rename if needed) several types/classes from the same package like so:
 ```
 use org.thiriumlang.example.{
-  Integer as RenamedInteger,
+  Integer: RenamedInteger,
   Float
 };
 ```
