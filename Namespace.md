@@ -35,7 +35,12 @@ use org.thoriumlang.example.{
 };
 ```
 
-Finally, one can import everything from a package with the `*` symbol:
+One can import everything from a package with the `*` symbol:
 ```
 use org.thoriumlang.example.*;
 ```
+
+The following packages are imported automatically:
+ * `org.thoriumlang`
+ * root
+ * current
