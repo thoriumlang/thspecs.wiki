@@ -3,7 +3,7 @@
 1. `class`: [Classes](Classes)
 1. `delegate`: [Classes](Classes)
 1. `false`: [BuiltIn](BuiltIn)
-1. `namespace`: [Methods](Methods)
+1. `namespace`: [Methods](Methods), [Types](Types)
 1. `none`: [BuiltIn](BuiltIn)
 1. `private`: [Classes](Classes), [Methods](Methods), [Types](Types)
 1. `public`: [Classes](Classes), [Methods](Methods), [Types](Types)
