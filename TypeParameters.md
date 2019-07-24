@@ -28,4 +28,3 @@ It is also possible to have type parameters on methods. The are expressed like s
 ```
 apply[T, U](val: T): U;
 ```
-```
