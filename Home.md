@@ -10,6 +10,6 @@
 * Pattern Matching
 * Data structures
 * Flow control
-* Generics
+* [TypeParameters](Generics)
 * [Sugar](Sugar)
 * [Keywords](Keywords)
