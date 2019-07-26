@@ -1,9 +1,6 @@
 # Introduction
 This page summarizes the different syntactic sugar thorium proposes.
 
-## `@` Class-scope shortcut
-`@something` is expanded to `this.something`.
-
 ## `?` Optional modifier
 Denotes an optional type: the type `Integer?` is expanded to `Integer | None`.
 
