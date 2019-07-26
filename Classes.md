@@ -131,3 +131,14 @@ post = Post {
 
 # Default methods
 Every class automatically implements the [built-in](BuiltIn) `Object` type.
+
+# Singleton
+When declaring a class, you can make it a singleton by adding the `singleton` modifier like so:
+```
+singleton class Universe {
+  // ...
+}
+```
+In that case, it is not allowed to implement a constructor with parameters. The only way to initialize the instance is to override the default no-args constructor.
+
+Using the singleton class is the the exact same as a non-singleton one, except that you always get the same instance when using `Universe()`.
