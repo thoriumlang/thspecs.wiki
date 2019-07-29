@@ -24,7 +24,7 @@ class BlogPost: Post {
 See [Methods](Methods) for more information about how to implement them.
 
 # Attributes
-Attributes are class variables. They work almost the same way as [method](Methods] variables, with some properties:
+Attributes are class variables. They work almost the same way as [method](Methods) variables, with some properties:
 * they are always private;
 * the type is mandatory;
 * they can be annotated with the `delegate` [keyword](Keywords): any unimplemented method that is present in any of the class's types will be dispatched to it;
