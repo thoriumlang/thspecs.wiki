@@ -20,6 +20,7 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `<=`   : `le(.)`
 * `<=>`  : `cmp(.)`
 * `<>`   : `diff(.)`
+* `><`   : `?(.)`
 * `==`   : `eq(.)` - logical equality
 * `!=`   : `neq(.)` - if not implemented falls back to `!eq(.)`
 * `===`  : `same(.)` - physical equality
@@ -47,11 +48,15 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `%`    : `mod(.)`
 * `&&`   : `and(.)`
 * `!&`   : `nand(.)` - if not implemented falls back to `!and(.)`
+* `!&&`  : `nand(.)` - if not implemented falls back to `!and(.)`
 * `||`   : `or(.)`
 * `!|`   : `nor(.)`  - if not implemented falls back to `!or(.)`
+* `!||`  : `nor(.)`  - if not implemented falls back to `!or(.)`
 * `^^`   : `xor(.)`
 * `!^`   : `nxor(.)` - if not implemented falls back to `!xor(.)`
+* `!^^`  : `nxor(.)` - if not implemented falls back to `!xor(.)`
 * `..`   : `gen(.)`
+* `...`  : `gen2(.)`
 * `^`    : `hat(.)`
 * `*.`   : `foreach(.)`
 * `!!`   : `apply(.)`
