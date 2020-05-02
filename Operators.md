@@ -60,6 +60,7 @@ Monadic operators are all infix operators, i.e. are placed between their operand
 * `^`    : `hat(.)`
 * `*.`   : `foreach(.)`
 * `!!`   : `apply(.)`
+* `??`   : `getOr(.)`
 
 `c = a > b` is then a syntactic sugar for `a.gt(b)`.  This means than `a`'s type must declare a method named `gt` that takes a single parameters of `b`'s type and returning a value of whatever type it wants (`c` will be of that return type). Note that `a.>(b)` is valid as well.
 
